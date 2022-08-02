@@ -53,7 +53,7 @@ You might want to get cities for a specific state:
 
 ```
 
-# Android
+# 3- Android
 As you all know, Google has removed HttpClient java class from Android Sdk, and since this library uses **HttpClient**, there's a solution which is telling the system that we still want to use HttpClient, by adding the next line in your gradle file.
 
 **Note**: don't forget to add Network permission in your Manifest.xml
@@ -64,3 +64,26 @@ useLibrary 'org.apache.http.legacy'
 }     
 ```
 
+Or you can just add this tag in your **Manifest.xml** under the 
+```xml
+<manifest>
+    ...
+    <application>
+        ...  
+        <uses-library android:name="org.apache.http.legacy" />
+    </application>
+    <uses-permission android:name="android.permission.INTERNET" />
+    ...
+</manifest>
+
+```
+        
+
+To know more about that check this post in stackoverflow  
+https://stackoverflow.com/questions/49644066/what-are-the-implications-of-the-removal-of-httpclient-in-android-m
+
+# 4- Demo
+you can find a demo java app here  
+https://github.com/rasmi-aw/Localisation-lib/tree/master/demo/LocalisationDemo
+
+and an android demo here
