@@ -81,7 +81,7 @@ String filePath = FileSaver.get().save(dz,"dz.svg");
 ```
 
 
-# 3 Android
+# 3- Android
 As you all know, Google has removed HttpClient java class from Android Sdk, and since this library uses **HttpClient**, there's a solution which is telling the system that we still want to use HttpClient, by adding the next line in your gradle file.
 
 **Note**: don't forget to add Network permission in your Manifest.xml
