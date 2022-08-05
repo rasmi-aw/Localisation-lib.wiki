@@ -71,6 +71,15 @@ for (Country c : countries) {
 //Get Algeria's square flag with code "dz"
 byte[] dz = Localisation.getCountryFlagSVG("dz", Form.RECTANGLE);
 ```
+**Note** you can save this svg bytes array into a file and get the full file path with one line of code, using my previously published library:  
+https://github.com/rasmi-aw/StorageManager
+
+```java
+//Get cities for a state
+String filePath = FileSaver.get().save(dz,"dz.svg");
+
+```
+
 
 # Android
 As you all know, Google has removed HttpClient java class from Android Sdk, and since this library uses **HttpClient**, there's a solution which is telling the system that we still want to use HttpClient, by adding the next line in your gradle file.
