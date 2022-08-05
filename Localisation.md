@@ -75,7 +75,7 @@ byte[] dz = Localisation.getCountryFlagSVG("dz", Form.RECTANGLE);
 https://github.com/rasmi-aw/StorageManager
 
 ```java
-//Get cities for a state
+//Save Svg flag (byte array) into a file and get its path
 String filePath = FileSaver.get().save(dz,"dz.svg");
 
 ```
