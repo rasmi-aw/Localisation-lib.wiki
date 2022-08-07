@@ -1,9 +1,4 @@
 # 1- Integration   
-Localisation is an open source java Library, it's used to add localisation layer to your java apps, till now it contains, Countries,States and cities, later we will add languages separately.  
-
-**Note**: This library executes an **http request** to fetch the needed data.
-
-# 1- Integration   
 This library can be used in many different ways, all versions are published on Maven Central, as all other libraries to use it you need to include its dependency in your code, the next steps give you a hint about that.
 
 ## 1.1 Maven   
