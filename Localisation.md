@@ -1,8 +1,5 @@
+# 1- Integration   
 Localisation is an open source java Library, it's used to add localisation layer to your java apps, till now it contains, Countries,States and cities, later we will add languages separately.  
-
-**Note**: This library executes an **http request** to fetch the needed data.
-
-# 1- Integration   Localisation is an open source java Library, it's used to add localisation layer to your java apps, till now it contains, Countries,States and cities, later we will add languages separately.  
 
 **Note**: This library executes an **http request** to fetch the needed data.
 
