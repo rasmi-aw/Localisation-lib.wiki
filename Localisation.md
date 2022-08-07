@@ -11,18 +11,18 @@ This library can be used in many different ways, all versions are published on M
  <dependency>
    <groupId>com.beastwall</groupId>
    <artifactId>localisation</artifactId>
-   <version>1.0.3</version>
+   <version>1.0.4</version>
  </dependency> 
 ```
 
 ## 1.2 Gradle   
 ```gradle 
-implementation 'com.beastwall:localisation:1.0.3'
+implementation 'com.beastwall:localisation:1.0.4'
 ```
 
 ## 1.3 Other methods   
 For other usages (gradle kotlin, scala etc...), see the link below  
-https://search.maven.org/artifact/com.beastwall/localisation/1.0.3/jar
+https://search.maven.org/artifact/com.beastwall/localisation/1.0.4/jar
 
 # 2- How to use it ?
 The library has one methods holder which is **Localisation** class, in contains some static methods to fetch your needed data, and it should be used as follows:
@@ -104,4 +104,9 @@ for (Country country : countries) {
 }
 ```
 
-# 3- Demo
+# 3- Demo(s)
+Find Our Java demo here:  
+https://github.com/rasmi-aw/Localisation-lib/tree/master/demo/LocalisationDemo
+
+Android demo here:  
+
